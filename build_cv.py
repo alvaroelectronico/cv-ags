@@ -30,6 +30,20 @@ def run(cmd: list[str], cwd: Path, log_path: Path) -> None:
         )
 
 
+def latexmk_is_usable() -> bool:
+    if shutil.which("latexmk") is None:
+        return False
+    try:
+        result = subprocess.run(
+            ["latexmk", "-version"],
+            capture_output=True,
+            timeout=10,
+        )
+    except (OSError, subprocess.TimeoutExpired):
+        return False
+    return result.returncode == 0
+
+
 def build_with_latexmk(engine: str, tex_file: Path, output_dir: Path) -> None:
     engine_flag = LATEXMK_ENGINE_FLAGS.get(engine)
     if engine_flag is None:
@@ -106,14 +120,21 @@ def main() -> int:
     output_dir = (ROOT / args.output_dir).resolve()
     output_dir.mkdir(parents=True, exist_ok=True)
 
-    use_latexmk = not args.no_latexmk and shutil.which("latexmk") is not None
+    use_latexmk = not args.no_latexmk and latexmk_is_usable()
     if use_latexmk:
         build_with_latexmk(args.engine, MAIN_TEX, output_dir)
     else:
         if shutil.which(args.engine) is None:
             sys.exit(
-                f"[build_cv] No se encontró '{args.engine}' ni 'latexmk' en el PATH. "
-                "Instala una distribución LaTeX (MiKTeX, TeX Live)."
+                f"[build_cv] No se encontró '{args.engine}' ni un 'latexmk' "
+                "funcional en el PATH. Instala una distribución LaTeX "
+                "(MiKTeX, TeX Live)."
+            )
+        if not args.no_latexmk and shutil.which("latexmk") is not None:
+            print(
+                "[build_cv] latexmk presente pero no operativo "
+                "(¿falta Perl?). Usando "
+                f"{args.engine} directamente."
             )
         build_with_pdflatex(args.engine, MAIN_TEX, output_dir, args.passes)
 

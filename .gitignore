@@ -1,0 +1,5 @@
+# Artefactos de compilación LaTeX
+build/
+
+# Documentación de referencia (PDFs pesados, no versionados)
+documentacion/
