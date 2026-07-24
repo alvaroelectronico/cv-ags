@@ -18,34 +18,32 @@ Referencia: `documentacion/Manual de Especificaciones Técnicas_CVN_V_1.4.3.pdf`
 
 ## 0. Datos personales / Identificación (000.010)
 
-- **ResearcherID y ORCID** (`cabecera_experiencia_investigadora.tex`) están en el apartado 5 (Experiencia científica). En el CVN el "Identificador digital de autor" (000.010.000.260/270) pertenece a **Identificación y contacto**. Convendría reflejarlos también (o trasladarlos) a Datos personales.
-- Coherencia menor: el correo en el CV es `alvaro.garcia@upm.es`; verificar que es el que se desea publicar.
+- ~~**ResearcherID y ORCID** (`cabecera_experiencia_investigadora.tex`) están en el apartado 5 (Experiencia científica). En el CVN el "Identificador digital de autor" (000.010.000.260/270) pertenece a **Identificación y contacto**.~~ ✅ **Resuelto**: trasladados a `datos_personales.tex` (sección 1).
+- ~~Coherencia menor: el correo en el CV es `alvaro.garcia@upm.es`; verificar que es el que se desea publicar.~~ ✅ Confirmado: se mantiene `alvaro.garcia@upm.es`.
 
 ## 2. Situación profesional (010)
 
 ### Contratos / Situación profesional anterior (`contratos.tex`)
-- **Clasificación dudosa**: "Tesorero – Asociación Juvenil ATZ" y "Tesorero – Asociación Educando" se consignan como *contratos y puestos de trabajo*. Son cargos en asociaciones (voluntariado), no puestos laborales; el propio CV los vuelve a citar en "Otros méritos" (`otros_actividad_tecnologica.tex`). Encajan mejor allí, no como contrato.
-- **Datos contradictorios entre apartados** para esas mismas entidades:
-  - ATZ: aquí "inicio 19/04/2007, duración 4 años"; en otros méritos "2006‑2012".
-  - Educando: aquí "inicio 01/04/1998, duración 3 años"; en otros méritos "1998‑2011".
-- **Orden no cronológico** de los puestos (2021, 2018, 2011, 2008, 2007, 2005, 2003, 1998) con los cargos asociativos intercalados.
+- ~~**Clasificación dudosa**: "Tesorero – Asociación Juvenil ATZ" y "Tesorero – Asociación Educando" se consignan como *contratos y puestos de trabajo*.~~ ✅ **Resuelto**: eliminadas de `contratos.tex`; el cargo de tesorero se conserva en "Otros méritos" (`otros_actividad_tecnologica.tex`).
+- ~~**Datos contradictorios entre apartados** para esas mismas entidades (ATZ, Educando).~~ ✅ **Resuelto** al eliminar la versión de `contratos.tex`; quedan solo las fechas de "Otros méritos" (Educando 1998‑2011, ATZ 2006‑2012).
+- ~~**Orden no cronológico** de los puestos con los cargos asociativos intercalados.~~ ✅ **Resuelto**: tras quitar las entradas asociativas, los contratos quedan en orden cronológico inverso (2021 → 2003).
 
 ### Cargos / Adjunto a Dirección (`cargos_estatutarios.tex`)
-- **Duración mal calculada**: 30/04/2014 – 22/04/2018 son **≈ 3 años 11 meses 22 días**, no "4 años y 19 días".
+- ~~**Duración mal calculada**: 30/04/2014 – 22/04/2018 son **≈ 3 años 11 meses**, no "4 años y 19 días".~~ ✅ **Resuelto**: corregido a "3 años y 11 meses".
 
 ### Tareas de coordinación (`otros_coordinacion.tex`)
-- **Duración mal calculada**: Coordinador del Máster MIO 12/03/2010 – 11/2012 son **≈ 2 años 8 meses**, no "2 años y 2 meses".
-- **Duplicidad**: "Responsable del Laboratorio" (inicio 01/09/2005, 4 años) aparece aquí **y** de nuevo, idéntico, en 6.2.3 Gestión I+D+i (`responsable_laboratorio.tex`). Debe figurar una sola vez.
+- ~~**Duración mal calculada**: Coordinador del Máster MIO 12/03/2010 – 11/2012 son **≈ 2 años 8 meses**, no "2 años y 2 meses".~~ ✅ **Resuelto**: corregido a "2 años y 8 meses".
+- ~~**Duplicidad**: "Responsable del Laboratorio" aparece aquí **y** en 6.2.3 Gestión I+D+i (`responsable_laboratorio.tex`).~~ ✅ **Resuelto**: eliminada de "Tareas de coordinación"; se mantiene en Gestión I+D+i (`responsable_laboratorio.tex`), que es el apartado CVN que le corresponde (060.020.040).
 
 ### Tareas de representación (`representacion.tex`)
-- Última entrada (Consejo de Departamento, diciembre 2000 – diciembre 2002) está **fuera de orden** y parece **solaparse/duplicar** con la tercera entrada (mismo consejo, 2005‑2007 y 2000‑2002). Revisar si son dos mandatos reales o una duplicación.
-- Formato de fechas mixto: unas en `mm/yyyy` textual ("septiembre 2000") y otra con rango metido en el campo inicio ("1/9/2005‑‑31/7/2007").
+- ~~Última entrada (Consejo de Departamento, dic 2000 – dic 2002) **fuera de orden** y posible duplicación con la tercera (2005‑2007).~~ ✅ **Aclarado y resuelto**: son **dos mandatos distintos** del mismo Consejo (dic 2000–dic 2002 y 2005–2007); no eran duplicado. Reordenadas en orden cronológico inverso (2005‑07 → 2000‑02).
+- ~~Formato de fechas mixto: rango metido en el campo inicio ("1/9/2005‑‑31/7/2007").~~ ✅ **Resuelto**: separado en `Fecha de inicio: 01/09/2005` / `Fecha de finalización: 31/07/2007`.
 
 ## 3. Formación académica recibida (020)
 
-- **Doctorado** (`titulacion_universitaria.tex`): falta el **Director/a de tesis** (campo CVN 020.010.020.170), recomendado para el doctorado.
-- **Idiomas** (`idiomas.tex`): la columna **"Comprensión auditiva" está vacía** para los tres idiomas (portugués, francés, inglés). El CVN (060/020.060) contempla nivel por destreza; conviene completarla o eliminarla.
-- Los cursos de inglés/francés listados bajo "Idiomas" son en realidad **cursos recibidos**; encajarían mejor en "Formación especializada" que dentro del nivel de idiomas (no es un error grave, pero mezcla dos cosas).
+- ~~**Doctorado** (`titulacion_universitaria.tex`): falta el **Director/a de tesis** (campo CVN 020.010.020.170), recomendado para el doctorado.~~ ✅ **Resuelto**: añadido "Director de tesis: Luis Miguel Arreche Bedia".
+- ~~**Idiomas** (`idiomas.tex`): la columna **"Comprensión auditiva" está vacía** para los tres idiomas (portugués, francés, inglés). El CVN (060/020.060) contempla nivel por destreza; conviene completarla o eliminarla.~~ ✅ **Resuelto**: completada la comprensión auditiva (portugués A1, francés B2, inglés A1).
+- ~~Los cursos de inglés/francés listados bajo "Idiomas" son en realidad **cursos recibidos**; encajarían mejor en "Formación especializada" que dentro del nivel de idiomas (no es un error grave, pero mezcla dos cosas).~~ ✅ **Resuelto**: trasladados a `cursos_especializacion.tex` (Formación especializada); `idiomas.tex` conserva solo la tabla de niveles por destreza.
 
 ## 4. Actividad docente (030)
 
