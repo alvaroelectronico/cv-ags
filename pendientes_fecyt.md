@@ -6,6 +6,18 @@ Convención: cada vez que se añada un mérito nuevo a un `.tex`, añadir aquí 
 
 ## Pendientes
 
+- [ ] **Artículo JCR en *Expert Systems with Applications*** — Espiga-Fernández, F., Ordieres-Meré, J. y García-Sánchez, Á. (2026). "A diagnostic framework for auditing decision logic in transformer-based portfolio allocation". Vol. 333, art. 134157. DOI: 10.1016/j.eswa.2026.134157. Acceso abierto (CC BY-NC); online 25/08/2026.
+  - Fichero: `secs/actividades_cientificas_tecnologicas/articulos_jcr.tex`
+  - Apartado CVN: 060.010.010 (Publicaciones, documentos científicos y técnicos — artículo científico)
+  - Añadido al repo: 11/09/2026
+  - Indexación: JCR 2025 (edición junio 2026), IF 9.4, Q1 en Computer Science–Artificial Intelligence, Engineering–Electrical & Electronic y Operations Research & Management Science. Posición exacta (rank) pendiente de consultar en Clarivate antes de subir a FECYT.
+
+- [ ] **Capítulo en *Springer Handbook of Data Engineering*** — González Suárez, A., González-Santander de la Cruz, G. y García-Sánchez, Á. (2026). "Predictive Analytics Models and Machine Learning". En F. Xhafa (Ed.), Springer Handbooks, pp. 159–170. ISBN 978-3-031-92371-5 / eBook 978-3-031-92372-2. DOI libro: 10.1007/978-3-031-92372-2. Colección indexada en Scopus.
+  - Fichero: `secs/actividades_cientificas_tecnologicas/capitulos_libros.tex`
+  - Apartado CVN: 060.010.010 (Publicaciones — capítulo de libro)
+  - Añadido al repo: 11/09/2026
+  - Certificado/evidencia: `H:\Mi unidad\...\certificados_cv\produccion\libros\lib_2026_handbook_of_data_engineering.pdf`
+  - Nota: verificar el DOI propio del capítulo (previsiblemente 10.1007/978-3-031-92372-2_10) en SpringerLink antes de subirlo.
 - [ ] **General Chair de ValencianTech'26** (International Workshop on Data Analytics, Algorithms and Artificial Intelligence; Valencia, 5–6 mar y 19–20 nov 2026)
   - Fichero: `secs/actividades_cientificas_tecnologicas/organizacion_jornadas.tex`
   - Apartado CVN: 060.020.030 (Organización de actividades de I+D+i)
@@ -35,6 +47,10 @@ Detectados el 23/07/2026 revisando los comentarios existentes en los `.tex`.
 
 ### Dirección de TFG (CVN 030.040)
 
+- [x] **TFG Helena Díaz-Meco Molina** — Estudio de la cadena de suministro y propuestas de mejora de los flujos logísticos en una empresa ferroviaria. Codirigido con José Javier Palomo Rodríguez. Grado en Ingeniería de Organización, ETSII. Septiembre 2026. Calificación pendiente de anotar.
+  - Fichero: `secs/actividad_docente/direccion_tfg.tex`
+  - Añadido al repo: 29/09/2026
+  - Registrado en FECYT: 29/09/2026
 - [ ] **TFG Eloísa Denia García** — Aplicación de reinforcement learning con decision transformers para la gestión de stocks. GIO, ETSII. Julio 2026.
   - Fichero: `secs/actividad_docente/direccion_tfg.tex` (línea ~108)
 - [ ] **TFG Alejandra Reliegos Ruiz** — Modelo de optimización para la planificación de la producción de un fabricante de componentes de automóviles. GIO, ETSII. Julio 2026.
