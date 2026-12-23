@@ -41,14 +41,15 @@ Convención: cada vez que se añada un mérito nuevo a un `.tex`, añadir aquí 
   - Añadido al repo: 23/07/2026
   - Nota: cuartil JCR pendiente de verificar en Clarivate/JCR antes de consignarlo (posible descatalogación de WoS).
 
-- [ ] **Artículo *Software Impacts* — decision-logic-audit** (Elsevier, ISSN 2665-9638). Espiga-Fernández, Ordieres-Meré y García-Sánchez (2026), vol. 30, art. 100901. DOI 10.1016/j.simpa.2026.100901
+- [x] **Artículo *Software Impacts* — decision-logic-audit** (Elsevier, ISSN 2665-9638). Espiga-Fernández, Ordieres-Meré y García-Sánchez (2026), art. 100901 (en prensa, sin volumen asignado). DOI 10.1016/j.simpa.2026.100901
   - Fichero: `secs/actividades_cientificas_tecnologicas/articulos_jcr.tex`
   - Apartado CVN: 060.010.010 (Publicaciones en revistas)
   - Añadido al repo: 23/12/2026
   - Carpeta documental: `H:\Mi unidad\academico\produccion\articulos\publicados\jcr\2026_software_impacts_decision_logic_audit` (falta el PDF; ScienceDirect bloquea la descarga automatizada)
   - **Indicios de calidad (JCR 2025, dato oficial Clarivate):** factor de impacto **1,5** (5 años: 1,8); categoría COMPUTER SCIENCE, SOFTWARE ENGINEERING; posición **97/130**; **Q3**; edición **ESCI**. Índice de inmediatez 0,3; vida media de citas 3,3; Eigenfactor 0,00153; Article Influence 0,389.
   - **Decisión pendiente:** la revista tiene cuartil JCR, pero por la edición **ESCI** (no SCIE). CNEAI/ANECA no siempre computan ESCI como "JCR". Se mantiene en el apartado JCR consignando la edición; revisar si la convocatoria concreta lo admite.
-  - Volumen 30 inferido (Crossref aún no publica el campo); confirmarlo en la página del número.
+  - Volumen: comprobado en ScienceDirect el 23/12/2026 → artículo *en prensa* (online 19/12/2026), **sin volumen asignado todavía**; el 30 era una inferencia y no se ha consignado. Añadir el volumen en el CVN cuando salga el número.
+  - Registrado en FECYT: 23/12/2026. Fecha de publicación 19/12/2026 (online); páginas 100901–100901; DOI y URL; posición de firma 3 de 3. Índice de impacto con fuente «Otros» = «Journal Citation Reports, edición ESCI, año 2025» (el desplegable solo ofrece «WOS (JCR)», que no recoge la edición): IF 1,5; COMPUTER SCIENCE, SOFTWARE ENGINEERING; 97/130; dentro del 25 %: No. El editor no tiene campo de cuartil, idioma ni acceso abierto: Q3, inglés y Gold OA CC-BY constan en «Resultados relevantes».
   - Artículo de software asociado al artículo metodológico de *Expert Systems with Applications* 333, 134157.
 
 ## Backlog (marcados `%Subir a FECYT` / `%TO-DO` en los .tex)
