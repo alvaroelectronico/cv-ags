@@ -47,6 +47,14 @@ Referencia: `documentacion/Manual de Especificaciones Técnicas_CVN_V_1.4.3.pdf`
 
 ## 4. Actividad docente (030)
 
+### Encuestas de evaluación docente (030.010.000.280–.330)
+- ~~**Misclasificación de módulo**: las encuestas al alumnado figuraban en el módulo 6, bajo *Períodos de actividad evaluados* (`actividades_cientificas_tecnologicas/evaluacion_docente.tex`). El CVN 060.030.070 está reservado a períodos evaluados y complementos (su campo *Nombre de la actuación*, 060.030.070.160, solo admite **Sexenio CNEAI / Quinquenio / Otros**). La evaluación de la calidad de la docencia es un **atributo de cada entrada de docencia impartida** (ítem 030.010): calificación obtenida (.280), calificación máxima posible (.290), entidad de evaluación (.300), tipo de entidad (.520) y tipo de evaluación (.320), cuya tabla `CVN_EVALUATION_A` incluye el valor **290 «Encuesta»**.~~ ✅ **Resuelto**: trasladadas al módulo 4 como `actividad_docente/evaluacion_calidad_docencia.tex`, dentro de *Formación académica impartida*. DOCENTIA se mantiene en 060.030.070, que sí es su apartado.
+- ~~**Dato no evaluable**: el resultado se resumía en prosa ("puntuaciones aproximadamente entre 3.2 y 5.0 sobre 5"), sin desglose por asignatura y curso, mientras la tabla detallada estaba comentada en el `.tex` y desactualizada.~~ ✅ **Resuelto**: la tabla se genera ahora con `scripts/extraer_encuestas.py` a partir de la hoja `encuestas` de `docencia_resumen_ag.xlsx` y de los PDF de Politécnica Virtual (`cursos_academicos/*/encuestas_*`). 83 valoraciones en 20 cursos (2002/2003–2025/2026).
+- ~~**Escala incoherente**: se declaraba "escala institucional de 1 a 5" para un período que llega a 2022/2023, cuando desde 2021/2022 la UPM puntúa sobre 10.~~ ✅ **Resuelto**: la escala se consigna por curso en la columna *Máx.* (campo .290) y el resumen normaliza sobre 10.
+- **Pendiente**: `encuestas_mcio2_2324.pdf` está **vacío (0 bytes)**; el valor de ese curso procede del xlsx y no tiene respaldo documental. Volver a descargarlo.
+- **Pendiente**: faltan las encuestas de **2019/2020 y 2020/2021** (docencia con venia docendi) y las de 2003/2004–2004/2005 (UC3M), que solo constan como "resultados positivos" sin desglose.
+- **Pendiente de coherencia con el certificado de docencia**: hay encuestas de Advanced Simulation Methods (2011/2012), Logística Industrial (2015/2016) y MCIO I (2012/2013) en cursos que el certificado del DIOAEE no acredita. Las incidencias quedan listadas como `% TO-DO` en la cabecera del `.tex` generado.
+
 ### Docencia no oficial (`cursos_seminarios.tex`)
 - **Placeholders sin rellenar** en la última entrada: `Nombre del evento: -.` y `Ciudad de celebración: Madrid, Desconocido.` Debe completarse o eliminarse.
 
@@ -145,7 +153,8 @@ Referencia: `documentacion/Manual de Especificaciones Técnicas_CVN_V_1.4.3.pdf`
 ### Premios (060.030.050) (`premios.tex`)
 - Errata de curso: "El Vector de Oro… curso **2015/2015**" (debería ser 2014/2015 o 2015/2016; la siguiente entrada ya es 2015/2016).
 
-### Períodos de actividad evaluados (060.030.070) (`periodos_reconocidos.tex`)
+### Períodos de actividad evaluados (060.030.070) (`periodos_reconocidos.tex` y `docentia.tex`)
+- ~~Las **encuestas docentes** colgaban de este apartado.~~ ✅ **Resuelto**: trasladadas al módulo 4 (ver *Encuestas de evaluación docente* en el apartado 4). Aquí quedan solo sexenios/quinquenios y DOCENTIA, que es un procedimiento de evaluación oficial ligado a complemento y encaja en la definición del ítem.
 - Errata: "**Tamos** de investigación/transferencia" → "**Tramos**".
 - **Incoherencias de duración**: un sexenio = 6 años y un quinquenio = 5 años, pero se listan tramos de longitud distinta:
   - Transferencia "1 (2011‑2018)" → 7 años.
@@ -171,5 +180,5 @@ Referencia: `documentacion/Manual de Especificaciones Técnicas_CVN_V_1.4.3.pdf`
 2. **Eliminar duplicidades** entre apartados: capítulos ↔ congresos; artículos ↔ capítulos; evaluación de tesis ↔ tribunales ↔ revisión; responsable de laboratorio; divulgación ↔ mesas/ponencias; otros méritos ↔ otros.
 3. **Corregir fechas**: futuras (grupo innovación 2026), imposibles (tribunal selección), duraciones mal calculadas (Adjunto Dirección, coordinador MIO), y los "20º4‑20º7".
 4. **Rellenar/eliminar placeholders**: "Desconocido", "‑", "DSA Catania", "CIO Sevilla", etc.
-5. **Reclasificar** méritos a su apartado CVN correcto (cargos asociativos, material docente que son congresos, estancias docentes vs. I+D+i, comité organizador).
+5. **Reclasificar** méritos a su apartado CVN correcto (cargos asociativos, material docente que son congresos, estancias docentes vs. I+D+i, comité organizador). ✅ Hecho para las **encuestas docentes**, que pasan del módulo 6 (060.030.070) al módulo 4 (030.010).
 6. **Corregir erratas** en datos de identificación de méritos (nombres, "Dastos", "Tamos", "G6", ISBN/ISSN, páginas).

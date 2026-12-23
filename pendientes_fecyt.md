@@ -22,6 +22,19 @@ Convención: cada vez que se añada un mérito nuevo a un `.tex`, añadir aquí 
   - Fichero: `secs/actividades_cientificas_tecnologicas/organizacion_jornadas.tex`
   - Apartado CVN: 060.020.030 (Organización de actividades de I+D+i)
   - Añadido al repo: 23/07/2026
+- [ ] **Encuestas de evaluación docente, 2002/2003–2025/2026** — 83 valoraciones en 20 cursos, por asignatura y titulación.
+  - Fichero: `secs/actividad_docente/evaluacion_calidad_docencia.tex` (generado por `scripts/extraer_encuestas.py`)
+  - Apartado CVN: **030.010** (Formación académica impartida). No es un mérito independiente: son campos de cada entrada de docencia impartida.
+    - 030.010.000.280 Calificación obtenida → valoración media del profesor
+    - 030.010.000.290 Calificación máxima posible → 5 hasta 2018/2019; 10 desde 2021/2022
+    - 030.010.000.300 Entidad de evaluación → Universidad Politécnica de Madrid (UC3M en 2003/2004–2004/2005)
+    - 030.010.000.520 Tipo de entidad → Universidad
+    - 030.010.000.320 Tipo de evaluación → **«Encuesta»** (tabla `CVN_EVALUATION_A`, id 290)
+    - 030.010.000.440/450/470 → España / Comunidad de Madrid / Madrid
+  - Añadido al repo: 16/11/2026
+  - Trasladado desde el módulo 6 (`060.030.070`), donde estaba mal clasificado. Ver `revision_cvn.md`, apartado 4.
+  - Nota: en el editor CVN el dato va asignatura a asignatura, así que el volcado es largo. Priorizar los cursos desde 2021/2022, que son los de la escala actual y los mejor valorados.
+
 - [ ] **Guest editor de *Soft Computing*** (Springer Nature, ISSN 1432-7643). Special Issue "Real-World Decision-Making with Hybrid Artificial Intelligence, Soft Computing, and Operations Research Methods". 2026
   - Fichero: `secs/actividades_cientificas_tecnologicas/editor.tex`
   - Apartado CVN: 060.020.010 (Comités científicos, técnicos y/o asesores — editor de revistas)
@@ -55,6 +68,27 @@ Detectados el 23/07/2026 revisando los comentarios existentes en los `.tex`.
   - Fichero: `secs/actividad_docente/direccion_tfg.tex` (línea ~108)
 - [ ] **TFG Alejandra Reliegos Ruiz** — Modelo de optimización para la planificación de la producción de un fabricante de componentes de automóviles. GIO, ETSII. Julio 2026.
   - Fichero: `secs/actividad_docente/direccion_tfg.tex` (línea ~110)
+
+### Documentación acreditativa de encuestas (no son méritos nuevos, son evidencias)
+
+Pendientes de conseguir antes de acreditar los datos de `evaluacion_calidad_docencia.tex`:
+
+- [ ] **Volver a descargar `encuestas_mcio2_2324.pdf`** de Politécnica Virtual: el fichero guardado está **vacío (0 bytes)**, así que el 9,24 de MCIO II en 2023/2024 solo tiene respaldo en el xlsx.
+- [ ] **Descargar las encuestas de primavera de 2025/2026** (Redes de Suministro y Técnicas de Soporte a la Decisión), que aún no están en `cursos_academicos/2526_etsii/encuestas_2526`.
+- [ ] **Encuestas de 2019/2020 y 2020/2021** (docencia con venia docendi): no consta ninguna. Comprobar si llegaron a realizarse.
+- [ ] **UC3M, 2003/2004–2004/2005**: solo consta "resultados positivos" sin desglose por asignatura. Pedir certificado a la Escuela Politécnica Superior si se quiere consignar el dato.
+- [x] ~~**Volcar al xlsx los datos de 2025/2026** ya extraídos de los PDF (MAD I 9,1; MCIO I 9,1; MCIO II 8,7; OSP 9,53).~~ Hecho el 16/11/2026: columna `25/26` insertada en la hoja `encuestas` con Excel (ajusta fórmulas y rangos combinados). Media del curso 9,11 sobre 10. Copia previa en `docencia_resumen_ag_backup_20261116_pre_encuestas_2526.xlsx`.
+- [x] ~~**Rotular la columna de 2018/2019** en la hoja `encuestas` del xlsx.~~ Hecho el 16/11/2026.
+- [x] ~~**Bloque de horas del xlsx desactualizado**: llegaba solo a 2023/2024.~~ Hecho el 16/11/2026: añadidas las columnas `24/25` y `25/26` con las horas del POD que recoge `formacion_academica_impartida.tex` (RS 30/–; MCIO I 30/36; MCIO II 30/9; OSP 22,5/60; MAD I 30/18; TSD 16/16). Totales 158,5 y 139, que coinciden con el CV. Extendido también el bloque de comprobación horas↔nota. Copias previas: `..._pre_horas.xlsx` y `..._pre_formato.xlsx`.
+- [x] ~~**Divergencia de horas entre el xlsx y el certificado del DIOAEE**: 2.915 h (xlsx) frente a 2.762 h (CV), con desajuste en 14 de los 24 cursos.~~ Resuelto el 16/11/2026: **mandan los certificados oficiales**, así que el bloque de horas de la hoja `encuestas` se ha puesto al dictado de ellos, línea a línea. Fuentes: certificado del DIOAEE de 11/12/2024 (2002/2003–2023/2024, con el detalle por asignatura y código de la `doc_2002_2024_dioaee_horas.docx`), certificado del Dpto. de Ing. Mecánica de la UC3M de 06/06/2005 (2003/2004–2004/2005) y POD de Politécnica Virtual para 2024/2025 y 2025/2026. Los 24 cursos cuadran ahora con la columna «Horas totales» del certificado y el total es 2.762 h. Copia previa en `docencia_resumen_ag_backup_20261116_pre_certificado.xlsx`.
+  - Alcance: 36 celdas corregidas y **2 filas nuevas**, de asignaturas certificadas que la hoja no recogía: *Planificación y Control de la Producción* (MUII, 902000241; 15 h en 2010/2011, 2011/2012 y 2012/2013) y *Organización de Sistemas Productivos* del GIO (55000641; 5 h en 2023/2024, que estaban sumadas en la fila del GITI).
+- [ ] **Docencia con encuesta que el certificado no acredita** (12 casos, antes se conocían 3). Al ajustar las horas al certificado han quedado valoraciones de alumnos sin horas certificadas detrás. Conviene preguntar al DIOAEE si el certificado está incompleto:
+  - *Métodos Matemáticos de la Especialidad*: el certificado acredita **un solo grupo** en 2006/2007–2009/2010 y 2011/2012, pero la hoja guarda **dos valoraciones** (una por especialidad) en todos esos cursos. Son 5 encuestas sin horas.
+  - *Simulación para el Diseño y Operación de Sistemas Logísticos*: hay encuesta en 2005/2006, 2007/2008, 2008/2009 y 2009/2010, cursos que el certificado no recoge para esa asignatura.
+  - *Advanced Simulation Methods* (2011/2012), *Logística Industrial* MUII (2015/2016) y *MCIO I* (2012/2013), ya detectados antes.
+  - Nota de método: el certificado distingue dos códigos de Métodos Matemáticos (50001671 y 50001971) pero no dice a qué especialidad corresponde cada uno. Se ha asignado 50001971 a la fila de Fabricación porque es el código del único curso con un solo grupo, 2005/2006, cuyas 8 h ya estaban en esa fila. Si resultara ser al revés, habría que intercambiar las horas de 2006/2007–2011/2012 entre las dos filas; los totales por curso no cambiarían.
+- [ ] **Posible docencia no recogida**: existe la carpeta `cursos_academicos/2425_etsii/logistica_industrial_2425`, pero Logística Industrial no figura en 2024/2025 ni en el CV ni en el xlsx. Comprobar si llegó a impartirse.
+- [ ] **Pedir al DIOAEE un certificado que cubra 2024/2025 y 2025/2026**: esas 297,5 h son las únicas que no están certificadas (salen del POD de Politécnica Virtual).
 
 ### Asistencia a congresos (otros méritos)
 

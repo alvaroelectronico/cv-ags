@@ -3,6 +3,7 @@
 \usepackage{hyperref} 
 \usepackage{enumitem}
 \usepackage{geometry}
+\usepackage{longtable}
 
 \setlength{\parindent}{0pt}
 
@@ -77,8 +78,15 @@
 
         \subsubsection{Docencia no oficial}
         \input{secs/actividad_docente/cursos_seminarios}
-   
-    
+
+        % Encuestas de evaluación docente al alumnado.
+        % Campos CVN 030.010.000.280/.290/.300/.320 del ítem de docencia impartida:
+        % la encuesta es un atributo de la docencia impartida (módulo 4), no un
+        % mérito del módulo 6 "Períodos de actividad evaluados" (060.030.070).
+        \subsubsection{Evaluación de la calidad de la docencia impartida}
+        \input{secs/actividad_docente/evaluacion_calidad_docencia}
+
+
     % 4.2 Dirección de tesis doctorales y/o trabajos fin de estudios
     \subsection{Dirección de tesis doctorales y/o trabajos fin de estudios}
 
@@ -125,19 +133,15 @@
     % 4.7 Otras actividades/méritos no incluidos en la relación anterior
     \subsection{Otras actividades/méritos no incluidos en la relación anterior}
 
-        % 4.7.1 EVALUACIÓN DOCENTE UNIVERSITARIA
-        % \subsubsection{Evaluación de la actividad docente}\label{evaluaciuxf3n-de-la-actividad-docente}
-        % \input{secs/actividad_docente/evaluacion_docente}
-              
-        % 4.7.2. PREMIOS TFT
+        % 4.7.1. PREMIOS TFT
         \subsubsection{Premios trabajos fin de titulación}\label{premios-tft}
         \input{secs/actividad_docente/direccion_premios_tft}
         
-        % 4.7.3. TRIBUNALES TFT
+        % 4.7.2. TRIBUNALES TFT
         \subsubsection{Participación en tribunales de Proyectos fin de carrera }\label{tribunales-tft}
         \input{secs/actividad_docente/tribunales_tft}
 
-        % 4.7.4 OTROS
+        % 4.7.3 OTROS
         \subsubsection{Otros méritos docentes}
         
             % TRIBUNALES DE TESIS
@@ -318,9 +322,11 @@
             
             \paragraph{Programa DOCENTIA}
             \input{secs/actividades_cientificas_tecnologicas/docentia}
-            
-            \paragraph{Encuestas docentes}
-            \input{secs/actividades_cientificas_tecnologicas/evaluacion_docente}
+
+            % Las encuestas al alumnado NO van aquí: el CVN 060.030.070 es para
+            % períodos evaluados y complementos (sexenios, quinquenios, DOCENTIA).
+            % Se han trasladado al módulo 4 (ítem 030.010), en
+            % secs/actividad_docente/evaluacion_calidad_docencia.tex.
 
         % Tribunales de selección
         \subsubsection{Participación en tribunales de selección o comisiones de evaluación}

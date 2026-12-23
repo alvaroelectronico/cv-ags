@@ -1,0 +1,179 @@
+% Generado por scripts/extraer_encuestas.py. No editar a mano:
+% relanzar el script tras actualizar las carpetas encuestas_<curso>.
+%
+% Campos CVN del item 030.010 (Formacion academica impartida):
+%   030.010.000.280 Calificacion obtenida       -> columna "Valoracion"
+%   030.010.000.290 Calificacion maxima posible -> columna "Max."
+%   030.010.000.300 Entidad de evaluacion       -> UPM / UC3M
+%   030.010.000.320 Tipo de evaluacion          -> "Encuesta" (CVN_EVALUATION_A, id 290)
+%
+% Incidencias detectadas en la ultima generacion:
+% TO-DO [coherencia] La hoja `encuestas` recoge valoracion de Advanced Simulation Methods en 2011/2012, pero el certificado de docencia solo acredita esa asignatura en 2012/2013. Aclarar con el departamento.
+% TO-DO [coherencia] La hoja `encuestas` recoge valoracion de Logistica Industrial (MUII) en 2015/2016 y 2016/2017, pero el certificado de docencia solo acredita el curso 2016/2017. Aclarar con el departamento.
+% TO-DO [coherencia] La hoja `encuestas` recoge valoracion de Metodos Cuantitativos de Ingenieria de Organizacion I (GITI) en 2012/2013, curso que no figura en el certificado de docencia (que empieza en 2013/2014). Aclarar.
+% TO-DO [coherencia] La tabla de encuestas que figuraba comentada en el antiguo evaluacion_docente.tex difiere en una decima en algunos cursos respecto a la hoja `encuestas` (p. ej. SSL 2015/2016, MAD I 2016/2017). Se toma el xlsx como fuente unica.
+% TO-DO [PDF] encuestas_mad1_2122.pdf (21/22, grupo G0645-55000645): sin bloque de valoracion del profesor; grupo impartido por otro profesor o encuesta sin datos. No se computa.
+% TO-DO [PDF] encuesta_mad1b_2223.pdf (22/23, grupo G0601-b-55000601-b): sin bloque de valoracion del profesor; grupo impartido por otro profesor o encuesta sin datos. No se computa.
+% TO-DO [PDF] encuestas_mcio2_2324.pdf: fichero vacio (0 bytes). Hay que descargarlo de nuevo.
+% TO-DO [PDF] encuestas_osp_t2_2526.pdf (25/26, grupo G0028-T2-55000028-T2): sin bloque de valoracion del profesor; grupo impartido por otro profesor o encuesta sin datos. No se computa.
+% TO-DO [huecos] Sin encuestas registradas en: 2003/2004, 2004/2005, 2019/2020, 2020/2021.
+% TO-DO [fuente] Cursos tomados del xlsx, sin PDF de respaldo en cursos_academicos: 2002/2003, 2005/2006, 2006/2007, 2007/2008, 2008/2009, 2009/2010, 2010/2011, 2011/2012, 2012/2013, 2013/2014, 2014/2015, 2015/2016, 2016/2017, 2017/2018, 2018/2019, 2023/2024.
+
+\textbf{Tipo de evaluación:} Encuesta institucional de satisfacción del
+alumnado sobre la docencia impartida.\\
+\textbf{Entidad de evaluación:} Universidad Politécnica de Madrid, Escuela
+Técnica Superior de Ingenieros Industriales (Madrid, España). En los cursos
+2003/2004 y 2004/2005 la evaluación correspondió a la Universidad Carlos III
+de Madrid, Escuela Politécnica Superior (Leganés, Madrid, España), con
+resultados positivos que no se conservan desglosados por asignatura.\\
+\textbf{Escala:} 1 a 5 hasta el curso 2018/2019 y 0 a 10 desde 2021/2022, por
+cambio del sistema institucional de encuestas de la UPM.\\
+\textbf{Dato consignado:} valoración media obtenida por el profesor en la
+encuesta de cada asignatura. Cuando la asignatura tuvo varios grupos
+impartidos por el profesor en el mismo curso, se consigna la media de los
+grupos.\\
+\textbf{Documentación acreditativa:} informes de encuesta emitidos por la UPM
+(Politécnica Virtual) y certificados de la Secretaría de la ETSII.
+
+\bigskip
+
+{\small
+\begin{longtable}{@{}llp{7.6cm}rr@{}}
+\hline
+\textbf{Curso} & \textbf{Titulación} & \textbf{Asignatura} & \textbf{Valoración} & \textbf{Máx.} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Curso} & \textbf{Titulación} & \textbf{Asignatura} & \textbf{Valoración} & \textbf{Máx.} \\
+\hline
+\endhead
+2002/2003 & II76 & Métodos Cuantitativos de Organización Industrial & 4,1 & 5 \\
+2005/2006 & II00 & Métodos Matemáticos de la Especialidad (Fabricación) & 4 & 5 \\
+2005/2006 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,1 & 5 \\
+2005/2006 & IOI03 & Modelos Cuantitativos Globales de Sistemas Logísticos & 3,2 & 5 \\
+2005/2006 & IOI03 & Técnicas de Simulación de Sistemas Logísticos & 4,4 & 5 \\
+2006/2007 & II00 & Métodos Matemáticos de la Especialidad (Fabricación) & 4,4 & 5 \\
+2006/2007 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 3,5 & 5 \\
+2006/2007 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,7 & 5 \\
+2006/2007 & IOI03 & Modelos Cuantitativos Globales de Sistemas Logísticos & 3,4 & 5 \\
+2007/2008 & II00 & Métodos Cuantitativos de Organización Industrial & 4,5 & 5 \\
+2007/2008 & II00 & Métodos Matemáticos de la Especialidad (Fabricación) & 3,6 & 5 \\
+2007/2008 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 2,9 & 5 \\
+2007/2008 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,9 & 5 \\
+2008/2009 & II00 & Métodos Matemáticos de la Especialidad (Fabricación) & 4,7 & 5 \\
+2008/2009 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 4,5 & 5 \\
+2008/2009 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,9 & 5 \\
+2008/2009 & IOI03 & Modelos Cuantitativos Globales de Sistemas Logísticos & 4,1 & 5 \\
+2009/2010 & II00 & Métodos Matemáticos de la Especialidad (Fabricación) & 4,7 & 5 \\
+2009/2010 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 4,7 & 5 \\
+2009/2010 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,8 & 5 \\
+2009/2010 & IOI03 & Modelos Cuantitativos Globales de Sistemas Logísticos & 4,8 & 5 \\
+2010/2011 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 4,1 & 5 \\
+2010/2011 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,5 & 5 \\
+2010/2011 & MUIO & Técnicas y Modelos Cuantitativos de Ingeniería de Organización & 3,5 & 5 \\
+2011/2012 & II00 & Métodos Matemáticos de la Especialidad (Fabricación) & 4 & 5 \\
+2011/2012 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 4,7 & 5 \\
+2011/2012 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 5 & 5 \\
+2011/2012 & MUIO & Advanced Simulation Methods & 4,8 & 5 \\
+2011/2012 & MUIO & Métodos Avanzados en Optimización en Producción y Logística & 4,7 & 5 \\
+2011/2012 & MUIO & Técnicas y Modelos Cuantitativos de Ingeniería de Organización & 3,9 & 5 \\
+2012/2013 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4,2 & 5 \\
+2012/2013 & II00 & Métodos Matemáticos de la Especialidad (Org. Ind.) & 4,1 & 5 \\
+2012/2013 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 4,8 & 5 \\
+2012/2013 & MUIO & Métodos Avanzados en Optimización en Producción y Logística & 3,7 & 5 \\
+2013/2014 & GITI & Herramientas para el Tratamiento de Datos y la Gestión de la Información & 3,8 & 5 \\
+2013/2014 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4,4 & 5 \\
+2013/2014 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 4,4 & 5 \\
+2013/2014 & GITI & Organización de la Producción & 3,8 & 5 \\
+2013/2014 & II00 & Simulación para el Diseño y la Operación de Sistemas Logísticos & 3,6 & 5 \\
+2013/2014 & MUIO & Métodos Avanzados en Optimización en Producción y Logística & 4,4 & 5 \\
+2013/2014 & MUIO & Simulación de Sistemas Logísticos & 4,4 & 5 \\
+2014/2015 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4,2 & 5 \\
+2014/2015 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 3,8 & 5 \\
+2014/2015 & MUIO & Simulación de Sistemas Logísticos & 3,1 & 5 \\
+2015/2016 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4,3 & 5 \\
+2015/2016 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 4 & 5 \\
+2015/2016 & MUII & Logística Industrial & 4,6 & 5 \\
+2015/2016 & MUIO & Simulación de Sistemas Logísticos & 2,2 & 5 \\
+2016/2017 & GIO & Métodos de Ayuda a la Decisión I & 3,7 & 5 \\
+2016/2017 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4 & 5 \\
+2016/2017 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 4 & 5 \\
+2016/2017 & MUII & Logística Industrial & 4 & 5 \\
+2016/2017 & MUIO & Simulación de Sistemas Logísticos & 2,9 & 5 \\
+2017/2018 & GIO & Métodos de Ayuda a la Decisión II & 4,4 & 5 \\
+2017/2018 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4,7 & 5 \\
+2017/2018 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 4,3 & 5 \\
+2017/2018 & MUIO & Simulación de Sistemas Logísticos & 1,6 & 5 \\
+2018/2019 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 4,1 & 5 \\
+2021/2022 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 9,3 & 10 \\
+2021/2022 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 8,6 & 10 \\
+2021/2022 & MUII & Redes de Suministro & 9,1 & 10 \\
+2022/2023 & GIO & Métodos de Ayuda a la Decisión I & 9,6 & 10 \\
+2022/2023 & GISD & Técnicas de Soporte a la Decisión & 9,5 & 10 \\
+2022/2023 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 9,6 & 10 \\
+2022/2023 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 9,4 & 10 \\
+2022/2023 & GITI & Organización de Sistemas Productivos & 9,3 & 10 \\
+2022/2023 & MUII & Redes de Suministro & 9,25 & 10 \\
+2023/2024 & GIO & Métodos de Ayuda a la Decisión I & 9,1 & 10 \\
+2023/2024 & GISD & Técnicas de Soporte a la Decisión & 9,4 & 10 \\
+2023/2024 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 9 & 10 \\
+2023/2024 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 9,24 & 10 \\
+2023/2024 & GITI & Organización de Sistemas Productivos & 9,1 & 10 \\
+2023/2024 & MUII & Redes de Suministro & 8,8 & 10 \\
+2024/2025 & GIO & Métodos de Ayuda a la Decisión I & 9 & 10 \\
+2024/2025 & GISD & Técnicas de Soporte a la Decisión & 9,7 & 10 \\
+2024/2025 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 9,5 & 10 \\
+2024/2025 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 9,1 & 10 \\
+2024/2025 & GITI & Organización de Sistemas Productivos & 9,6 & 10 \\
+2024/2025 & MUII & Redes de Suministro & 8,2 & 10 \\
+2025/2026 & GIO & Métodos de Ayuda a la Decisión I & 9,1 & 10 \\
+2025/2026 & GITI & Métodos Cuantitativos de Ingeniería de Organización I & 9,1 & 10 \\
+2025/2026 & GITI & Métodos Cuantitativos de Ingeniería de Organización II & 8,7 & 10 \\
+2025/2026 & GITI & Organización de Sistemas Productivos & 9,53 & 10 \\
+\hline
+\end{longtable}
+}
+
+\textbf{Titulaciones:} II76: Ingeniero Industrial (plan 1976); II00: Ingeniero Industrial (plan 2000); IOI03: Ingeniero de Organización Industrial (plan 2003); MUIO: Máster Universitario en Ingeniería de Organización; MUII: Máster Universitario en Ingeniería Industrial; GITI: Grado en Ingeniería en Tecnologías Industriales; GIO: Grado en Ingeniería de Organización; GISD: Grado en Ingeniería y Sistemas de Datos.
+
+\bigskip
+
+\textbf{Resumen por curso.} Media de las asignaturas evaluadas en cada
+curso, normalizada sobre 10 para hacer comparables las dos escalas:
+
+{\small
+\begin{longtable}{@{}lrrr@{}}
+\hline
+\textbf{Curso} & \textbf{Asignaturas} & \textbf{Media} & \textbf{Media sobre 10} \\
+\hline
+\endfirsthead
+\hline
+\textbf{Curso} & \textbf{Asignaturas} & \textbf{Media} & \textbf{Media sobre 10} \\
+\hline
+\endhead
+2002/2003 & 1 & 4,1 / 5 & 8,2 \\
+2005/2006 & 4 & 3,92 / 5 & 7,85 \\
+2006/2007 & 4 & 4 / 5 & 8 \\
+2007/2008 & 4 & 3,98 / 5 & 7,95 \\
+2008/2009 & 4 & 4,55 / 5 & 9,1 \\
+2009/2010 & 4 & 4,75 / 5 & 9,5 \\
+2010/2011 & 3 & 4,03 / 5 & 8,07 \\
+2011/2012 & 6 & 4,52 / 5 & 9,03 \\
+2012/2013 & 4 & 4,2 / 5 & 8,4 \\
+2013/2014 & 7 & 4,11 / 5 & 8,23 \\
+2014/2015 & 3 & 3,7 / 5 & 7,4 \\
+2015/2016 & 4 & 3,77 / 5 & 7,55 \\
+2016/2017 & 5 & 3,72 / 5 & 7,44 \\
+2017/2018 & 4 & 3,75 / 5 & 7,5 \\
+2018/2019 & 1 & 4,1 / 5 & 8,2 \\
+2021/2022 & 3 & 9 / 10 & 9 \\
+2022/2023 & 6 & 9,44 / 10 & 9,44 \\
+2023/2024 & 6 & 9,11 / 10 & 9,11 \\
+2024/2025 & 6 & 9,18 / 10 & 9,18 \\
+2025/2026 & 4 & 9,11 / 10 & 9,11 \\
+\hline
+\textbf{Media de los 20 cursos evaluados} & & & \textbf{8,41} \\
+\hline
+\end{longtable}
+}
+
