@@ -51,6 +51,12 @@ Convención: cada vez que se añada un mérito nuevo a un `.tex`, añadir aquí 
   - Volumen 30 inferido (Crossref aún no publica el campo); confirmarlo en la página del número.
   - Artículo de software asociado al artículo metodológico de *Expert Systems with Applications* 333, 134157.
 
+- [ ] **Proyecto SHINE** — Scaling up Hydrogen-based Industrial technology for carbon-NEutral high temperature gas electric heaters. RFCS-2025, ref. 101254434. 01/10/2026–30/09/2030 (48 meses). IP del bloque II de la UPM (128.695 € de 308.875 € de contribución UE); IP del bloque I: Joaquín Ordieres Meré. Código OTT E2605400298.
+  - Fichero: `secs/experiencia_cientifica_tecnologica/proyectos_competitivos.tex`
+  - Apartado CVN: 050.020.010 (Proyectos de I+D+i competitivos)
+  - Añadido al repo: 29/12/2026
+  - Evidencia: `H:\Mi unidad\academico\investigacion\proyectos\2025_shine_E2605400298\ott_dossier_E2605400298`
+
 ## Backlog (marcados `%Subir a FECYT` / `%TO-DO` en los .tex)
 
 Detectados el 23/07/2026 revisando los comentarios existentes en los `.tex`.
