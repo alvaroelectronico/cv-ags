@@ -58,6 +58,20 @@ Convención: cada vez que se añada un mérito nuevo a un `.tex`, añadir aquí 
   - Añadido al repo: 29/12/2026
   - Evidencia: `H:\Mi unidad\academico\investigacion\proyectos\2025_shine_E2605400298\ott_dossier_E2605400298`
 
+> Encargo en curso para los cambios de finales de diciembre de 2026: `encargos/fecyt_2026-12-30.md`.
+
+- [ ] **Tutoría de prácticas de Marta Moreno Martínez** — Serveo Servicios, S.A. Prácticas curriculares, Grado en Ingeniería de Organización, ETSII. 03/11/2026–22/12/2026, 180 horas (6 ECTS). Curso 2026/2027. Tutor académico.
+  - Fichero: `secs/actividad_docente/tutorias_academicas.tex`
+  - Apartado CVN: 030.050 (Tutorías académicas de estudiantes)
+  - Añadido al repo: 30/12/2026
+  - Nota: en FECYT las prácticas van agrupadas en una sola entrada; hay que editarla, no crear otra.
+
+- [ ] **Baja de ETIKA** en proyectos no competitivos (050.020.020): el proyecto no salió. Retirado del repo el 29/12/2026; en FECYT constaba en la exportación del 02/06/2026.
+
+- [ ] **Coordinación de grupos** (050.010): IP del grupo de investigación IOL desde el 18/09/2025 y del grupo de innovación educativa desde el 12/09/2025.
+  - Fichero: `secs/experiencia_cientifica_tecnologica/grupo_investigacion.tex`
+  - Corregido en el repo: 29/12/2026
+
 ## Backlog (marcados `%Subir a FECYT` / `%TO-DO` en los .tex)
 
 Detectados el 23/07/2026 revisando los comentarios existentes en los `.tex`.
